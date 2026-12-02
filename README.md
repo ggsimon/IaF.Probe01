@@ -5,6 +5,7 @@
 本项目基于Apache License Version 2.0开源
 
 制作视频请移步bilibili：https://www.bilibili.com/video/BV1Mxn26eEam/
+我观看的视频链接为：https://www.bilibili.com/video/BV1Mxn26eEam/?spm_id_from=333.1391.0.0&vd_source=6c98514ea8576ff2b1efcce3901f8ba9
 
 本项目参考的其他开源项目：
 
